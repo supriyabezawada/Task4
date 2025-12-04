@@ -1,0 +1,90 @@
+body {
+    background: linear-gradient(rgb(238, 92, 116), rgb(237, 118, 137), rgb(250, 161, 176));
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main card */
+.card {
+    background: #b0f1f6;
+    width: 420px;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.title {
+    color: #0c0e11;
+    margin-bottom: 10px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.icon {
+    font-size: 28px;
+    vertical-align: middle;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Form items */
+.label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    background: #272728;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background: #bcd7f5;
+}
+
+/* Output section */
+.result-title {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #f15a5a;
+}
+
+.result {
+    font-size: 32px;
+    color: #0b16f5;   /* GREEN result */
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.error {
+    font-size: 22px;
+    color: #e60000;   /* RED error text */
+    font-weight: bold;
+    margin-top: 10px;
+}
